@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta de Navidad para Melinda</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: #f5f5f5;
+      overflow-x: hidden;
+    }
+
+    /* CONTENEDOR PRINCIPAL */
+    .card {
+      position: relative;
+      max-width: 900px;
+      margin: 100px auto;
+      background: rgba(0,0,0,0.55);
+      padding: 45px;
+      border-radius: 20px;
+      box-shadow: 0 0 35px rgba(0,180,255,0.35);
+      opacity: 0;
+      transform: scale(0.9);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #7ecbff;
+      margin-bottom: 35px;
+      font-size: 2.4em;
+      letter-spacing: 2px;
+    }
+
+    p {
+      line-height: 1.9;
+      font-size: 1.1em;
+      margin-bottom: 22px;
+      text-align: justify;
+    }
+
+    .firma {
+      margin-top: 45px;
+      text-align: right;
+      font-style: italic;
+      color: #7ecbff;
+      font-size: 1.1em;
+    }
+
+    audio { display: none; }
+
+    /* LUCES NAVIDEÑAS */
+    .lights {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 45px;
+      display: flex;
+      justify-content: space-around;
+      z-index: 20;
+    }
+    .light {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      animation: blink 2s infinite alternate;
+    }
+    .red { background: #ff4d4d; }
+    .green { background: #4dff88; }
+    .blue { background: #4da6ff; }
+    .yellow { background: #ffe066; }
+
+    @keyframes blink { from {opacity:0.4;} to{opacity:1;} }
+
+    /* CORAZONES */
+    .heart {
+      position: fixed;
+      top: -10%;
+      font-size: 20px;
+      color: rgba(126,203,255,0.8);
+      animation: fall linear infinite;
+      z-index: 1;
+    }
+    @keyframes fall { to { transform: translateY(110vh); } }
+
+    /* NIEVE */
+    .snow {
+      position: fixed;
+      top: -10%;
+      font-size: 14px;
+      color: white;
+      opacity: 0.7;
+      animation: fall linear infinite;
+      z-index: 1;
+    }
+
+    /* BOTÓN DE ABRIR */
+    #openButton {
+      display: block;
+      margin: 200px auto;
+      padding: 25px 50px;
+      font-size: 1.5em;
+      color: white;
+      background: #7ecbff;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    #openButton:hover { background: #4da6ff; }
+
+  </style>
+</head>
+<body>
+
+  <!-- MÚSICA -->
+  <audio autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- LUCES NAVIDEÑAS -->
+  <div class="lights">
+    <div class="light red"></div>
+    <div class="light green"></div>
+    <div class="light blue"></div>
+    <div class="light yellow"></div>
+    <div class="light red"></div>
+    <div class="light green"></div>
+    <div class="light blue"></div>
+    <div class="light yellow"></div>
+  </div>
+
+  <!-- BOTÓN ABRIR CARTA -->
+  <button id="openButton">Abrir carta 🎄</button>
+
+  <!-- CARTA -->
+  <div class="card" id="cardContent">
+    <h1>Querida Melinda</h1>
+
+    <p>Sé que tal vez ya no quieras verme, pero aun así espero que puedas leer estas palabras con calma. No las escribo para presionarte ni para cambiar tus decisiones, sino porque hay cosas que necesitaba decir desde la honestidad.</p>
+
+    <p>Si pudiera borrar algunas palabras que dije en el pasado, lo haría. Me equivoqué en muchas cosas. Tenías razón cuando decías que no estaba siendo honesto conmigo mismo. Durante mucho tiempo no supe quién era ni cómo expresar lo que sentía de la manera correcta.</p>
+
+    <p>Hubo un momento en el que quise correr a buscarte y convencerte de que te quedaras conmigo. Pero después entendí algo importante: tú tienes derecho a vivir tu vida. Solo se es joven una vez, y no sería justo que yo aparezca para quitarte esa experiencia. Sal, vive, conoce personas, descúbrete. Tal vez pienses que ya sabes quién eres, pero yo aprendí que a veces hace falta equivocarse y explorarse para estar seguro.</p>
+
+    <p>Aun así, quiero ser sincero: no quiero que te vayas. Sé que cuando me conociste todo era más ligero, más bonito. Yo también extraño esa etapa. En ese entonces las cosas me iban bien: estudiaba con tranquilidad, no vivía tan estresado y tenía más tiempo para ti, para cuidarte, para coquetearte… como dices tú, jajaja. Ese lado mío se fue apagando cuando nuestra relación terminó. No estoy en mi mejor momento, y tú lo notaste. Últimamente siento que nada me sale como quisiera.</p>
+
+    <p>Sé que he cometido errores por amor, por celos y por miedo. No lo justifico. Pero de algo estoy completamente seguro: quiero una vida a tu lado, no algo pasajero.</p>
+
+    <p>Antes de conocerte, soñaba con una mujer como tú: linda, tranquila, buena, con un corazón hermoso; alguien que me motive a ser mejor cada día. Y llegaste a mi vida. Pero también sé que, así como eres tranquila, tienes un carácter fuerte y tomas decisiones firmes. Por eso solo te pido que, si puedes, pienses en nosotros y en lo que podríamos construir juntos.</p>
+
+    <p>Tú pedías un hombre que te quiera, que te ame, que te cuide, que te consienta y te acompañe. Yo llegué a tu vida con todo eso… y también con un defecto: amo con mucha intensidad, no puedo medir mi amor lo mio es amar con todo o no hacerlo. No siempre supe manejarlo bien, pero nunca fue falta de amor.</p>
+
+    <p>Durante todo este año deseé, en silencio, que mi linda novia regresara conmigo para Navidad. No por una fecha, sino por lo que significaba para nosotros. A veces recuerdo por qué decidimos estar juntos, recuerdo cuando me decías que te hacía sentir especial, que te trataba con cariño y cuidado. Eso no ha cambiado. El amor nunca te va a faltar conmigo, y tú lo sabes. Incluso en lo más simple —hasta para tus materiales de estudio, jajaja— siempre quise estar para ti. Solo me gustaría que intentes creer una vez más en lo que sentimos. Estamos atravesando un momento difícil, sí, pero de corazón te digo que creo en nosotros. Confío en que el 2026 puede ser un gran año para los dos, si decidimos caminarlo juntos, con más calma, más madurez y más amor, en un camino que sea solo nuestro.</p>
+
+    <p>Me gustaría que nos diéramos la oportunidad de conocernos más, con más calma y madurez. Yo no te quiero para un momento, te quiero para siempre. Sé que hoy no puedo ofrecerte grandes cosas materiales, pero te ofrezco algo sincero: mi amor, mi esfuerzo y mis sueños. Dame tiempo; sueño con dártelo todo y sé que puedo llegar lejos. Me gustaría que me acompañes en ese camino.</p>
+
+    <p>Solo quiero que confíes en mí, que caminemos juntos en los momentos buenos y en los difíciles.</p>
+
+    <p>Y si decides no estar conmigo, te deseo de corazón lo mejor. Ojalá encuentres la felicidad, donde sea que esté. Una parte de mí espera que sea a mi lado, pero por encima de todo quiero que seas feliz, incluso si no es conmigo.</p>
+
+    <p>Te amo melida. Te amé desde el primer momento en que te conocí y siempre te amaré de alguna forma.</p>
+
+    <p>Si esta carta llega a ti y hay alguna señal, estaré esperando ese mensaje que pueda cambiarlo todo y permitirnos comenzar el 2026 con más paz, más amor y más tranquilidad. Y si no, aun así, gracias… por haber sido parte de mi vida.</p>
+
+    <div class="firma">Con todo mi cariño,<br>José</div>
+  </div>
+
+  <!-- CORAZONES AZULES -->
+  <script>
+    function heart() {
+      const h = document.createElement("div");
+      h.className = "heart";
+      h.innerHTML = "💙";
+      h.style.left = Math.random()*100+"vw";
+      h.style.animationDuration = (Math.random()*5+5)+"s";
+      document.body.appendChild(h);
+      setTimeout(()=>h.remove(),10000);
+    }
+    setInterval(heart, 500);
+
+    function snow() {
+      const s = document.createElement("div");
+      s.className = "snow";
+      s.innerHTML = "❄";
+      s.style.left = Math.random()*100+"vw";
+      s.style.animationDuration = (Math.random()*5+5)+"s";
+      document.body.appendChild(s);
+      setTimeout(()=>s.remove(),10000);
+    }
+    setInterval(snow, 700);
+
+    // ABRIR CARTA
+    const button = document.getElementById("openButton");
+    const card = document.getElementById("cardContent");
+    button.addEventListener("click", () => {
+      card.classList.add("show");
+      button.style.display = "none";
+    });
+  </script>
+
+</body>
+</html>
